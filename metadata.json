@@ -1,0 +1,6 @@
+{
+  "name": "Luxe Detailing Studio",
+  "description": "Premium luxury car detailing platform with dynamic styling, service manager, interactive gallery, CRM booking dashboard, and AI package copywriting.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

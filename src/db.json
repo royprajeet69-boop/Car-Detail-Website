@@ -1,0 +1,296 @@
+{
+  "services": [
+    {
+      "id": "ser_c73a8",
+      "name": "Ceramic Coating",
+      "description": "Multi-year liquid glass polymer shield that chemically bonds to your vehicle's clear coat, offering hyper-hydrophobic protection, intense showroom gloss, and complete defense against UV or chemical stains.",
+      "price": 899,
+      "duration": "1 Full Day",
+      "image": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&q=80&w=800",
+      "slug": "ceramic-coating",
+      "details": [
+        "Premium Decontamination Wash & Clay Bar Treatment",
+        "Single-stage Paint Refinement to maximize gloss",
+        "Application of certified 5-Year Professional Coating on all painted panels",
+        "UV-protective trim treatments",
+        "Hydrophobic glass protective coat applied to the windshield"
+      ]
+    },
+    {
+      "id": "ser_e29d4",
+      "name": "Paint Correction",
+      "description": "Exquisite multi-stage machine polishing process designed to safely polish out swirl marks, light webbing scratched into the clear coat, oxidation, and optical defects, restoring absolute reflection and depth.",
+      "price": 599,
+      "duration": "1.5 - 2 Days",
+      "image": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=800",
+      "slug": "paint-correction",
+      "details": [
+        "Precision multi-point paint gauge thickness mapping",
+        "Two-stage compounding and polishing polish",
+        "Safe removal of up to 90% of sub-surface defects",
+        "Application of premium carnauba premium glaze",
+        "Exhaustive IPA panels wipe-down to ensure pristine surface finish"
+      ]
+    },
+    {
+      "id": "ser_a18b9",
+      "name": "Interior Restoration",
+      "description": "Complete restoration of your cabin's original essence. Deep steam cleaning, leather conditioning, stain extraction, and electrostatic sterilization that treats leather, alcantara, and metals like museum artifacts.",
+      "price": 249,
+      "duration": "4 - 6 Hours",
+      "image": "https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&q=80&w=800",
+      "slug": "interior-restoration",
+      "details": [
+        "Steam extraction of carpets and floor mats",
+        "Alcantara decontamination and safe fabric sealants",
+        "Conditioning of premium leathers with pH-balanced protective food",
+        "Safe visual instrumentation dusting and detailing of switches",
+        "Full internal cabin purification and electrostatic air sanitation"
+      ]
+    },
+    {
+      "id": "ser_f92ca",
+      "name": "Excluding Exterior Detail",
+      "description": "High-fidelity hand scrub and decontamination ritual paired with premium mechanical sealant to provide weeks of mirror glaze, protection, and slick tactile texture.",
+      "price": 199,
+      "duration": "2 - 3 Hours",
+      "image": "https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?auto=format&fit=crop&q=80&w=800",
+      "slug": "exterior-detailing",
+      "details": [
+        "Surgical pH-neutral multi-stage snow foam cannon bathe",
+        "Wheel well power-cleaning and brake caliper hand wash",
+        "Synthetic clay bar iron fallout decontamination",
+        "High-grade micro-abrasive paint sealant application",
+        "Satin tire finish and trim treatment"
+      ]
+    },
+    {
+      "id": "ser_b37d8",
+      "name": "Engine Bay Detailing",
+      "description": "Meticulous cleaning of the heart of your vehicle. Steam-removed grease, surgical brush agitation, and heat-resistant dressings that make your powertrain compartment immediately look brand new.",
+      "price": 149,
+      "duration": "2 Hours",
+      "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&q=80&w=800",
+      "slug": "engine-bay",
+      "details": [
+        "Delicate wrapping of sensitive alternator & electronics",
+        "Low-pressure dry steam degreasing",
+        "Safe surgical agitation of nooks & heat shields",
+        "Application of anti-static dry-touch trim preserve dressing",
+        "Under-hood heat liner gentle deep extract"
+      ]
+    },
+    {
+      "id": "ser_df2f9",
+      "name": "Headlight Restoration",
+      "description": "Multi-stage wet sanding and premium clear-coat sealing that transforms cloudy, oxidized headlights back to optical purity, enhancing safe illumination.",
+      "price": 99,
+      "duration": "1.5 Hours",
+      "image": "https://images.unsplash.com/photo-1542282088-fe8426682b8f?auto=format&fit=crop&q=80&w=800",
+      "slug": "headlight-restoration",
+      "details": [
+        "Surrounding paint protect tape masking",
+        "3-grade dynamic wet-sanding to eliminate yellowing",
+        "Optical polishing slurry refinement",
+        "UV protective ceramic clear coat application",
+        "24-hour cure heat lamp trigger"
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "id": "pkg_9a382",
+      "name": "Essential Package",
+      "description": "The perfect maintenance program for kept vehicles. Renews luster, clears minor grime, and applies deep defensive protective glaze.",
+      "price": 249,
+      "duration": "3 Hours",
+      "features": [
+        "Premium pH-neutral Snow-Foam Wash",
+        "Clay Bar paint decontamination",
+        "Light Interior Vacuum & cabin dust wipedown",
+        "Streak-free internal and external glass cleaning",
+        "Application of 3-month high-gloss synthetic spray sealant"
+      ]
+    },
+    {
+      "id": "pkg_2d819",
+      "name": "Premium Package",
+      "description": "An deep-dive therapeutic detailing. Rejuvenates interior fabrics, restores paint color depth, and lays down heavy chemical shields.",
+      "price": 499,
+      "duration": "6 Hours",
+      "features": [
+        "Everything in Essential Package included",
+        "Single-stage mechanical gloss enhancement polish",
+        "Steam extraction of carpet mats & seat treatments",
+        "pH leather deep clean & nourishing conditioning feed",
+        "Engine bay degreasing & protective visual dress",
+        "Application of 12-Month premium sealant protect"
+      ],
+      "popular": true
+    },
+    {
+      "id": "pkg_f2849",
+      "name": "Ultimate Protection Package",
+      "description": "Absolute perfection. Includes multi-stage paint correction to eliminate swirls, followed by certified 5-year ceramic coating on all panels, wheels, and glass.",
+      "price": 1299,
+      "duration": "2 Days",
+      "features": [
+        "Full multi-stage machine paint correction (removal of 90% swirls)",
+        "Certified 5-Year professional ceramic coating barrier",
+        "Wheel faces & caliper ceramic coating",
+        "Full hydrophobic glass protective seal on all windows",
+        "Complete pristine interior steam restoration & ceramic leather guards",
+        "Complementary first 6-month wash check-up"
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "tst_91f",
+      "name": "Marcus Sterling",
+      "carModel": "Porsche 911 GT3 RS",
+      "rating": 5,
+      "comment": "Obsessive is an understatement. They spent hours under custom light bars mapping paint depth before even touching my GT3. The final mirror gloss is purely breathtaking. Absolute elite service.",
+      "date": "May 12, 2026",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=120"
+    },
+    {
+      "id": "tst_k44",
+      "name": "Elena Rostova",
+      "carModel": "Audi R8 V10 Performance",
+      "rating": 5,
+      "comment": "Had the Ultimate Ceramic package done. I am amazed by the hydrophobic properties — water leaves the panels instantly during rain. Dust barely settles. Best detailing atelier I have ever used.",
+      "date": "June 02, 2026",
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=120"
+    },
+    {
+      "id": "tst_y82",
+      "name": "David Thorne",
+      "carModel": "Mercedes-Maybach S580",
+      "rating": 5,
+      "comment": "The leather restorative process restored the Maybach's original rich matte texture and fragrance. Fully professional, transparent communication, and stunning delivery. Truly matches the standards of premium brands.",
+      "date": "June 14, 2026",
+      "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=120"
+    }
+  ],
+  "faqs": [
+    {
+      "id": "faq_a83",
+      "name": "What is the differences between ceramic coating and traditional car wax?",
+      "question": "What is the differences between ceramic coating and traditional car wax?",
+      "answer": "Traditional wax acts as a soft temporary wax sitting on top of paint and typically lasts 4 to 8 weeks. Professional ceramic coatings are formulated as silica dioxide liquid glass polymers. They cure, chemically cross-link, and become a semi-permanent hard barrier. They offer superior UV resistance, premium gloss, heat defense, and active hydrophobic self-cleaning properties that easily last 3 to 5 years.",
+      "category": "Coatings"
+    },
+    {
+      "id": "faq_b22",
+      "name": "What does 'Paint Correction' actually mean?",
+      "question": "What does 'Paint Correction' actually mean?",
+      "answer": "Paint correction is a specialized mechanical leveling process using high-precision machine buffer compounds. It securely level micro-layers of the clear coat to eliminate swirls, buffer scars, micro-scratches, bird drop etching, and water mineral spots, restoring clean crystal reflections rather than burying defects underneath fillers.",
+      "category": "Paint Correction"
+    },
+    {
+      "id": "faq_c91",
+      "name": "How long will you need to keep my vehicle?",
+      "question": "How long will you need to keep my vehicle?",
+      "answer": "Essential maintenance takes approximately 3 to 4 hours. Core restorative details (such as Interior Restorations) occupy 5 to 8 hours. Multi-stage Paint Corrections coupled with multi-layered Ceramic Coatings demand at least 24 to 48 hours to secure complete moisture isolation and heat-lamp curing loops.",
+      "category": "Scheduling"
+    },
+    {
+      "id": "faq_d77",
+      "name": "How should I maintain my car after clay treatment or coating?",
+      "question": "How should I maintain my car after clay treatment or coating?",
+      "answer": "Always rely on safe two-bucket washing techniques using premium pH-balanced lubrication shampoos. Avoid automatic friction car washes with plastic brushes, which instantly micro-scratch your coating. Use only plush microfiber drying towels or high-velocity filtered blowers.",
+      "category": "Maintenance"
+    }
+  ],
+  "gallery": [
+    {
+      "id": "gal_8173",
+      "title": "Paint Refinement Correction",
+      "description": "Multi-stage compounding restoring absolute clarity and metallic flakes reflection on a gloss black Porsche 911 panel.",
+      "beforeImage": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&q=85&w=600",
+      "afterImage": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&q=85&w=600"
+    },
+    {
+      "id": "gal_8271",
+      "title": "Cabin Leather Leather Restoration",
+      "description": "pH-safe luxury deep-clean and matte leather hydration feed on custom Mercedes interiors.",
+      "beforeImage": "https://images.unsplash.com/photo-1542282088-fe8426682b8f?auto=format&fit=crop&q=85&w=600",
+      "afterImage": "https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&q=85&w=600"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "bkg_71a2c",
+      "customerName": "Julian Vance",
+      "customerEmail": "julian@vance-holdings.com",
+      "customerPhone": "+1 (555) 938-2182",
+      "serviceId": "ser_c73a8",
+      "packageId": "pkg_2d819",
+      "serviceName": "Ceramic Coating",
+      "packageName": "Premium Package",
+      "date": "2026-06-22",
+      "time": "09:00",
+      "carMake": "Tesla",
+      "carModel": "Model S Plaid",
+      "notes": "Interested in adding microfiber screen protection if possible. Paint has slight transport swirl marks.",
+      "status": "confirmed",
+      "createdAt": "2026-06-16T15:22:11.000Z"
+    },
+    {
+      "id": "bkg_k8182",
+      "customerName": "Sarah Sterling",
+      "customerEmail": "ssterling@designgroup.io",
+      "customerPhone": "+1 (555) 831-2911",
+      "serviceId": "ser_e29d4",
+      "packageId": "pkg_f2849",
+      "serviceName": "Paint Correction",
+      "packageName": "Ultimate Protection Package",
+      "date": "2026-06-25",
+      "time": "08:30",
+      "carMake": "Porsche",
+      "carModel": "Taycan Turbo S",
+      "notes": "Triple layer coat requested on front bumper. Paint has noticeable gravel dust scuffs.",
+      "status": "pending",
+      "createdAt": "2026-06-17T05:12:44.000Z"
+    }
+  ],
+  "theme": {
+    "primaryColor": "#0A0A0A",
+    "secondaryColor": "#FFFFFF",
+    "accentColor": "#D4AF37",
+    "fontFamily": "Space Grotesk",
+    "logoText": "LUXE DETAIL",
+    "heroTitle": "Your Vehicle Deserves Absolute Perfection.",
+    "heroSubtitle": "Elite automotive aesthetic engineering workshops. Restoring showroom reflections and certified high-grade ceramic shell shields for valuable marques.",
+    "contactEmail": "excellence@luxedetailstudio.com",
+    "contactPhone": "+1 (800) 555-LUXE",
+    "whatsappNumber": "+15552182182",
+    "address": "100 Prestige Boulevard, Suite A, Silicon Valley, CA",
+    "activeThemeName": "Noir"
+  },
+  "emailLogs": [
+    {
+      "id": "eml_91aa8",
+      "to": "julian@vance-holdings.com",
+      "subject": "Booking Confirmation - LUXE DETAIL",
+      "body": "Dear Julian Vance,\n\nWe are pleased to confirm your upcoming reservation with Luxe Detailing Studio.\n\nDetails:\n- Service: Ceramic Coating (Premium Package)\n- Scheduled Date: June 22, 2026 at 09:00 AM\n- Vehicle: Tesla Model S Plaid\n\nOur certified technicians look forward to restoring and protecting your vehicle. Please make sure the trunk is cleared of larger personal belongings. If you need any adjustments, feel free to reach out via call or WhatsApp.\n\nRefined Regards,\nLuxe Detailing Studio Concierge Teams",
+      "timestamp": "2026-06-16T15:25:00.000Z",
+      "type": "booking_confirmed"
+    },
+    {
+      "id": "eml_a19d2",
+      "to": "ssterling@designgroup.io",
+      "subject": "Booking Received - LUXE DETAIL",
+      "body": "Dear Sarah Sterling,\n\nThank you for choosing Luxe Detailing Studio. We have successfully received your booking request for Paint Correction (Ultimate Protection Package) on June 25, 2026 at 08:30 AM.\n\nOur concierge team will review the reservation and verify capacity parameters before issuing your formal confirmation email shortly.\n\nDetails of Vehicle:\n- Porsche Taycan Turbo S\n\nRefined Regards,\nLuxe Detailing Studio Concierge Teams",
+      "timestamp": "2026-06-17T05:12:44.000Z",
+      "type": "booking_created"
+    }
+  ],
+  "stats": {
+    "views": 4820,
+    "conversions": 3.8,
+    "bookingsCount": 18,
+    "revenue": 14280
+  }
+}
